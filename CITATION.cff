@@ -17,7 +17,7 @@ version: 2.5.0
 date-released: '2026-12-22'
 doi: 10.5281/zenodo.17328971
 repository-code: https://github.com/morelrep/MOREL-constructor
-url: https://zenodo.org/records/17703413
+url: https://doi.org/10.5281/zenodo.17328971
 license: lgpl-3.0-or-later
 keywords:
 - metadata
