@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: Mobile Open Resilient Electronic Libraries
+message: If you use this software, please cite it using the metadata from this file.
+type: software
+authors:
+- family-names: Febres
+  given-names: Eduardo
+  orcid: https://orcid.org/0000-0001-9866-0223
+abstract: MOREL is a simple, blog-aware, static site generator to create Mobile, Open,
+  Resilient, Electronic Libraries. MOREL takes simple bibliographic collections, runs
+  them through the Jekyll site generator, and creates a static website ready to be
+  served for free by Github pages, with no need or writing code. MOREL sites can also
+  be published through freemium deployment services such as Netlify, and through commercial
+  or institutional servers. MOREL is perfect to create personal, project, or organization
+  archives, using third party storage on services such as Archive.org.
+version: 2.5.0
+date-released: '2026-12-22'
+doi: 10.5281/zenodo.17328971
+repository-code: https://github.com/morelrep/MOREL-constructor
+url: https://zenodo.org/records/17703413
+license: lgpl-3.0-or-later
+keywords:
+- metadata
+- digital-humanities
+- Digital humanities
