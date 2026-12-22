@@ -1,0 +1,52 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "name": "Mobile Open Resilient Electronic Libraries (MOREL)",
+  "alternateName": "MOREL-constructor",
+  "description": "MOREL is a simple, blog-aware, static site generator to create Mobile, Open, Resilient, Electronic Libraries. MOREL takes simple bibliographic collections, runs them through the Jekyll site generator, and creates a static website ready to be served for free by GitHub Pages, with no need for writing code. MOREL sites can also be published through freemium deployment services such as Netlify, and through commercial or institutional servers. MOREL is perfect to create personal, project, or organization archives, using third party storage on services such as Archive.org.",
+  "version": "2.5.0",
+  "identifier": "https://doi.org/10.5281/zenodo.17328971",
+  "codeRepository": "https://github.com/morelrep/MOREL-constructor",
+  "url": "https://morelrep.github.io/MOREL-constructor/",
+  "sameAs": "https://zenodo.org/records/17703413",
+  "license": "https://spdx.org/licenses/LGPL-3.0-or-later",
+  "dateCreated": "2025-10-14",
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22",
+  "programmingLanguage": [
+    "HTML",
+    "JavaScript",
+    "SCSS",
+    "Ruby"
+  ],
+  "runtimePlatform": [
+    "Jekyll",
+    "GitHub Pages"
+  ],
+  "applicationCategory": "Digital Humanities",
+  "keywords": [
+    "digital humanities",
+    "cultural heritage",
+    "digital heritage",
+    "metadata",
+    "static site generator",
+    "Zotero",
+    "minimal computing"
+  ],
+  "author": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0000-0001-9866-0223",
+      "givenName": "Eduardo",
+      "familyName": "Febres"
+    }
+  ],
+  "maintainer": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0000-0001-9866-0223",
+      "givenName": "Eduardo",
+      "familyName": "Febres"
+    }
+  ]
+}
